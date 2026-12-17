@@ -1,0 +1,1160 @@
+[
+    {
+        "id": "dadb76c1-7e6a-4e47-8cd6-0f41e71ae63e",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T13:11:45.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "f813a3c806e74cdb85a1babd21a6fa97",
+                    "message": "Improve application performance",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                },
+                {
+                    "sha": "ab1b8bc293b8426297e15365026940cb",
+                    "message": "Fix API response handling",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "c33bb2d7-49c2-4328-999f-e77af5813829",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_001"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-15T18:21:57.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "number": 33,
+            "pull_request": {
+                "title": "Fix backend API issues",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "2f4b20c1-3196-442e-a188-016fe77aabf4",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_001"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-17T01:18:28.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "issue": {
+                "number": 72,
+                "title": "Review dashboard metrics",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "46ed2e5a-6e99-4805-926c-fe68aa918a8f",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-15T19:01:55.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "commented"
+            },
+            "pull_request": {
+                "number": 47
+            }
+        }
+    },
+    {
+        "id": "c473c263-6f64-47af-810a-72ccf4809340",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-15T02:23:05.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "d2f9b5f19aed4865a4600c809691aafc",
+                    "message": "Improve error handling",
+                    "author": {
+                        "name": "dev_005"
+                    }
+                },
+                {
+                    "sha": "a7f2b8a6bb464bfb90e8744430302acf",
+                    "message": "Add database integration",
+                    "author": {
+                        "name": "dev_005"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "d41f757c-4a2f-4bab-b2d8-daa72e0c2564",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-15T19:47:10.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "number": 98,
+            "pull_request": {
+                "title": "Improve ingestion pipeline",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "242a4de9-243f-4617-bf54-74cad1e04d80",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-12T17:07:25.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "issue": {
+                "number": 11,
+                "title": "Fix dashboard loading issue",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "8f4bacb1-f777-478a-b25f-6feffb03ffde",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-13T13:35:25.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "approved"
+            },
+            "pull_request": {
+                "number": 12
+            }
+        }
+    },
+    {
+        "id": "021bec22-9e71-4d10-87b6-9615ae4e345b",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T10:17:06.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "79e95ae2409a4663ae0cfbf3f643a409",
+                    "message": "Fix authentication bug",
+                    "author": {
+                        "name": "dev_002"
+                    }
+                },
+                {
+                    "sha": "673d91b81d6f412ba273ce6ae6079235",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_002"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "ce7098df-fb07-4d71-b92f-14af814c60e3",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-13T22:09:08.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "number": 70,
+            "pull_request": {
+                "title": "Fix backend API issues",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "313b083d-4251-41f3-b50a-0d926b2ba54e",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T02:43:28.093909+00:00",
+        "payload": {
+            "action": "reopened",
+            "issue": {
+                "number": 21,
+                "title": "Add developer activity tracking",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "10576326-f807-4ddd-86a3-f61e765deeed",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-13T19:50:33.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "approved"
+            },
+            "pull_request": {
+                "number": 88
+            }
+        }
+    },
+    {
+        "id": "987721ef-8fd6-447c-8862-73db64aa7228",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_001"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-12T12:04:34.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "bedae60048ca43919c002c0703539ba2",
+                    "message": "Fix authentication bug",
+                    "author": {
+                        "name": "dev_001"
+                    }
+                },
+                {
+                    "sha": "194343b091434540969a4039bd5002c0",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_001"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "9e81ac8a-5707-4197-bef8-81c0d305df61",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T09:50:15.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "number": 65,
+            "pull_request": {
+                "title": "Fix backend API issues",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "80a0ca68-0c72-4d6a-8372-d79d974ee54e",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T16:39:57.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "issue": {
+                "number": 73,
+                "title": "Resolve database connection error",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "1d0fbf88-7f6b-4523-8c46-e17b8aeeb5d3",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-12T10:30:58.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "changes_requested"
+            },
+            "pull_request": {
+                "number": 46
+            }
+        }
+    },
+    {
+        "id": "3cb1dedd-6c77-4b57-8d9a-8d535b962487",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-14T00:31:25.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "d70ac96efd654a9e9cf65152d144bfe1",
+                    "message": "Improve application performance",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                },
+                {
+                    "sha": "e71cb950c8f14829a3a921c2fa3863b8",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "8f2255e5-8a88-47eb-8bf9-212ed2886457",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-14T14:43:50.093909+00:00",
+        "payload": {
+            "action": "closed",
+            "number": 19,
+            "pull_request": {
+                "title": "Add analytics functionality",
+                "state": "closed",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "e6031b99-96ad-4945-b29e-b7e3f0f7f334",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T03:48:10.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "issue": {
+                "number": 24,
+                "title": "Resolve database connection error",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "4cf3af0a-7d4a-4f95-9a19-f53ca18d72d6",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-17T05:03:54.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "changes_requested"
+            },
+            "pull_request": {
+                "number": 100
+            }
+        }
+    },
+    {
+        "id": "3ed4fb53-6ee6-4829-b02b-8a6e3b4ddfc0",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-13T03:33:00.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "e7db356bd0624818b84e6c22c1416294",
+                    "message": "Fix API response handling",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                },
+                {
+                    "sha": "fc986cefa2d9412aad6a97406719c9d4",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "c5bb601c-049e-43cd-b1f9-6aec52571d9b",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-12T03:42:09.093909+00:00",
+        "payload": {
+            "action": "synchronize",
+            "number": 2,
+            "pull_request": {
+                "title": "Fix backend API issues",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "120a0e92-2b35-4416-876a-4f6818bd4dcc",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-12T01:38:55.093909+00:00",
+        "payload": {
+            "action": "reopened",
+            "issue": {
+                "number": 82,
+                "title": "Fix dashboard loading issue",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "91a624ef-5b54-4858-b78a-36357020d55c",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-10T16:53:30.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "approved"
+            },
+            "pull_request": {
+                "number": 51
+            }
+        }
+    },
+    {
+        "id": "d8f5582c-eade-43f1-a5d0-5b987236ac9e",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-14T00:59:35.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "de9dd32d472843ada3c87cfe5a97b54e",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                },
+                {
+                    "sha": "f18a1c41b5f74a21a078f63d5d846642",
+                    "message": "Add database integration",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "651a5442-c21b-412d-811f-da9de2b216ae",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T10:35:52.093909+00:00",
+        "payload": {
+            "action": "closed",
+            "number": 86,
+            "pull_request": {
+                "title": "Improve ingestion pipeline",
+                "state": "closed",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "348685dd-1c6c-4890-8a9d-d33626bdc706",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T13:44:34.093909+00:00",
+        "payload": {
+            "action": "closed",
+            "issue": {
+                "number": 57,
+                "title": "Improve API documentation",
+                "state": "closed"
+            }
+        }
+    },
+    {
+        "id": "a0d1fd6b-2d5d-4292-91f8-dcddd7b9dd87",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T16:46:51.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "commented"
+            },
+            "pull_request": {
+                "number": 32
+            }
+        }
+    },
+    {
+        "id": "66c74c7b-bdcf-4af6-9dd1-ddf6ce5060b9",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T09:16:05.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 1,
+            "distinct_size": 1,
+            "commits": [
+                {
+                    "sha": "0a74556d1316472d9967c2d8dd2f4832",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "2930eab9-09b5-4e7c-8e49-59310a8ded8f",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-12T06:26:14.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "number": 9,
+            "pull_request": {
+                "title": "Optimize database queries",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "b89ba208-bc3f-43a3-a0e9-f482342e2268",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-10T10:18:05.093909+00:00",
+        "payload": {
+            "action": "closed",
+            "issue": {
+                "number": 85,
+                "title": "Add developer activity tracking",
+                "state": "closed"
+            }
+        }
+    },
+    {
+        "id": "932f5785-15d2-473d-9f0a-c9e26f752eac",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T06:27:59.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "approved"
+            },
+            "pull_request": {
+                "number": 68
+            }
+        }
+    },
+    {
+        "id": "563741a8-b1f3-4e35-8773-95922273e306",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-10T14:37:47.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "a3057bb46dfa417899ce5a9fcd573c4a",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                },
+                {
+                    "sha": "c931cdf13fb84ef289fb7ea79a015929",
+                    "message": "Improve application performance",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "ba3bbcc0-0173-43b3-bd63-33da1e40ebf4",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_001"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-10T15:42:16.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "number": 23,
+            "pull_request": {
+                "title": "Improve ingestion pipeline",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "f33cb740-6e33-4723-b882-2fec1aa00a9b",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T11:33:15.093909+00:00",
+        "payload": {
+            "action": "closed",
+            "issue": {
+                "number": 52,
+                "title": "Fix dashboard loading issue",
+                "state": "closed"
+            }
+        }
+    },
+    {
+        "id": "292562a3-0b67-4dc2-83c0-915f53d875d9",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T09:27:14.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "commented"
+            },
+            "pull_request": {
+                "number": 39
+            }
+        }
+    },
+    {
+        "id": "b332fe43-0d27-443b-b7e0-883a1ed2ec7f",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-12T03:56:44.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 3,
+            "distinct_size": 3,
+            "commits": [
+                {
+                    "sha": "e97995be64e74f388cbfb8c1fe8b8a65",
+                    "message": "Add database integration",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                },
+                {
+                    "sha": "549ac1b4f4fa426c856a71cf7a98ccdf",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                },
+                {
+                    "sha": "c4cf0c3ec3014db883ef6fcea9f096db",
+                    "message": "Improve application performance",
+                    "author": {
+                        "name": "dev_004"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "435f89b9-26a6-443c-b28f-2cb68953fbb6",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-14T11:43:03.093909+00:00",
+        "payload": {
+            "action": "closed",
+            "number": 63,
+            "pull_request": {
+                "title": "Optimize database queries",
+                "state": "closed",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "dffd0162-1bee-4144-9eaa-b8783c385c23",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-15T10:17:59.093909+00:00",
+        "payload": {
+            "action": "reopened",
+            "issue": {
+                "number": 59,
+                "title": "Resolve database connection error",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "80e3e1ba-014d-4f1a-9cf3-610a02bd3425",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-14T05:15:28.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "changes_requested"
+            },
+            "pull_request": {
+                "number": 73
+            }
+        }
+    },
+    {
+        "id": "545d281c-7e41-48a9-9cdf-e1d311b9c4df",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T03:45:42.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 2,
+            "distinct_size": 2,
+            "commits": [
+                {
+                    "sha": "2f33ada7c22147ffba038da58e74643a",
+                    "message": "Fix API response handling",
+                    "author": {
+                        "name": "dev_002"
+                    }
+                },
+                {
+                    "sha": "fa3a2ad868ce4abcaecc89d21f9aa71d",
+                    "message": "Update dashboard components",
+                    "author": {
+                        "name": "dev_002"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "e53ff7e1-1f47-4b27-8dc8-b5d0f398790f",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T04:43:08.093909+00:00",
+        "payload": {
+            "action": "synchronize",
+            "number": 15,
+            "pull_request": {
+                "title": "Update frontend dashboard",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "d1607a63-7a47-4b58-9293-24635fd971e3",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_004"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-15T00:51:09.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "issue": {
+                "number": 53,
+                "title": "Review dashboard metrics",
+                "state": "open"
+            }
+        }
+    },
+    {
+        "id": "8af8cb63-72e2-4960-9b76-91b07859faad",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-11T13:34:16.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "approved"
+            },
+            "pull_request": {
+                "number": 44
+            }
+        }
+    },
+    {
+        "id": "e1b5748c-3c0a-411a-ad40-685231ee8fb9",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_002"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-13T03:23:50.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 3,
+            "distinct_size": 3,
+            "commits": [
+                {
+                    "sha": "01ff0e7a2dc04293bde032ad91e03d44",
+                    "message": "Improve error handling",
+                    "author": {
+                        "name": "dev_002"
+                    }
+                },
+                {
+                    "sha": "8837daafb767420aa5b74c33a9739fb7",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_002"
+                    }
+                },
+                {
+                    "sha": "f915bd406f7744d0b6f35e55f9c1742d",
+                    "message": "Refactor ingestion pipeline",
+                    "author": {
+                        "name": "dev_002"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "d6dba100-789d-4dd5-a970-c09ee768c10d",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-13T05:51:38.093909+00:00",
+        "payload": {
+            "action": "opened",
+            "number": 89,
+            "pull_request": {
+                "title": "Fix backend API issues",
+                "state": "open",
+                "merged": false
+            }
+        }
+    },
+    {
+        "id": "4cdc9393-fc2a-4089-a322-6a32d24ef35d",
+        "type": "IssuesEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T01:45:56.093909+00:00",
+        "payload": {
+            "action": "closed",
+            "issue": {
+                "number": 2,
+                "title": "Improve API documentation",
+                "state": "closed"
+            }
+        }
+    },
+    {
+        "id": "cad3b546-09bc-4cd2-b788-84fc0a7662dd",
+        "type": "PullRequestReviewEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-16T20:09:24.093909+00:00",
+        "payload": {
+            "action": "submitted",
+            "review": {
+                "state": "approved"
+            },
+            "pull_request": {
+                "number": 41
+            }
+        }
+    },
+    {
+        "id": "cb184450-07d0-450a-abfb-e799e2127d37",
+        "type": "PushEvent",
+        "actor": {
+            "login": "dev_003"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-15T15:39:24.093909+00:00",
+        "payload": {
+            "ref": "refs/heads/main",
+            "size": 3,
+            "distinct_size": 3,
+            "commits": [
+                {
+                    "sha": "402818e0a0e74ad89b3fe82b6a45cc37",
+                    "message": "Fix API response handling",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                },
+                {
+                    "sha": "045189e8d24d45328e2657e5d37a62f3",
+                    "message": "Add database integration",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                },
+                {
+                    "sha": "92a7eb75e5f24cef989a6e4c0d190093",
+                    "message": "Improve application performance",
+                    "author": {
+                        "name": "dev_003"
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "id": "bccabb95-ea64-4d76-a1d0-7ed9eff08db8",
+        "type": "PullRequestEvent",
+        "actor": {
+            "login": "dev_005"
+        },
+        "repo": {
+            "name": "project-team/cognistream"
+        },
+        "created_at": "2026-12-10T13:52:15.093909+00:00",
+        "payload": {
+            "action": "synchronize",
+            "number": 10,
+            "pull_request": {
+                "title": "Improve ingestion pipeline",
+                "state": "open",
+                "merged": false
+            }
+        }
+    }
+]
