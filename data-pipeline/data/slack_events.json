@@ -1,0 +1,2242 @@
+[
+  {
+    "event_id": "slack_0_32",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-07T09:03:00"
+  },
+  {
+    "event_id": "slack_0_28",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-07T10:05:00"
+  },
+  {
+    "event_id": "slack_0_17",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T10:13:00"
+  },
+  {
+    "event_id": "slack_0_38",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T10:27:00"
+  },
+  {
+    "event_id": "slack_0_26",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T10:33:00"
+  },
+  {
+    "event_id": "slack_0_8",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T10:34:00"
+  },
+  {
+    "event_id": "slack_0_0",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T10:54:00"
+  },
+  {
+    "event_id": "slack_0_31",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T10:54:00"
+  },
+  {
+    "event_id": "slack_0_10",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T11:07:00"
+  },
+  {
+    "event_id": "slack_0_39",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T11:08:00"
+  },
+  {
+    "event_id": "slack_0_27",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T11:36:00"
+  },
+  {
+    "event_id": "slack_0_35",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T11:36:00"
+  },
+  {
+    "event_id": "slack_0_6",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T11:43:00"
+  },
+  {
+    "event_id": "slack_0_16",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T11:46:00"
+  },
+  {
+    "event_id": "slack_0_12",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T12:16:00"
+  },
+  {
+    "event_id": "slack_0_4",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T12:23:00"
+  },
+  {
+    "event_id": "slack_0_22",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T12:37:00"
+  },
+  {
+    "event_id": "slack_0_19",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T12:44:00"
+  },
+  {
+    "event_id": "slack_0_5",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T12:45:00"
+  },
+  {
+    "event_id": "slack_0_1",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T12:48:00"
+  },
+  {
+    "event_id": "slack_0_13",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T12:53:00"
+  },
+  {
+    "event_id": "slack_0_20",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T12:54:00"
+  },
+  {
+    "event_id": "slack_0_3",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T12:58:00"
+  },
+  {
+    "event_id": "slack_0_14",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T12:58:00"
+  },
+  {
+    "event_id": "slack_0_18",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T13:10:00"
+  },
+  {
+    "event_id": "slack_0_29",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-07T13:17:00"
+  },
+  {
+    "event_id": "slack_0_24",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T13:29:00"
+  },
+  {
+    "event_id": "slack_0_9",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-07T13:30:00"
+  },
+  {
+    "event_id": "slack_0_30",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T13:33:00"
+  },
+  {
+    "event_id": "slack_0_21",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-07T13:34:00"
+  },
+  {
+    "event_id": "slack_0_7",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-07T13:44:00"
+  },
+  {
+    "event_id": "slack_0_11",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-07T14:00:00"
+  },
+  {
+    "event_id": "slack_0_34",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-07T14:05:00"
+  },
+  {
+    "event_id": "slack_0_37",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T14:14:00"
+  },
+  {
+    "event_id": "slack_0_36",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T14:31:00"
+  },
+  {
+    "event_id": "slack_0_25",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T15:48:00"
+  },
+  {
+    "event_id": "slack_0_2",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T16:12:00"
+  },
+  {
+    "event_id": "slack_0_15",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T16:44:00"
+  },
+  {
+    "event_id": "slack_0_23",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-07T16:49:00"
+  },
+  {
+    "event_id": "slack_0_33",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-07T17:32:00"
+  },
+  {
+    "event_id": "slack_1_37",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T09:08:00"
+  },
+  {
+    "event_id": "slack_1_29",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T09:40:00"
+  },
+  {
+    "event_id": "slack_1_25",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T09:51:00"
+  },
+  {
+    "event_id": "slack_1_26",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-08T09:58:00"
+  },
+  {
+    "event_id": "slack_1_20",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-08T10:00:00"
+  },
+  {
+    "event_id": "slack_1_24",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T10:02:00"
+  },
+  {
+    "event_id": "slack_1_27",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T10:10:00"
+  },
+  {
+    "event_id": "slack_1_6",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T10:12:00"
+  },
+  {
+    "event_id": "slack_1_8",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T10:12:00"
+  },
+  {
+    "event_id": "slack_1_34",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T10:15:00"
+  },
+  {
+    "event_id": "slack_1_18",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-08T10:35:00"
+  },
+  {
+    "event_id": "slack_1_13",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-08T10:40:00"
+  },
+  {
+    "event_id": "slack_1_17",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-08T10:40:00"
+  },
+  {
+    "event_id": "slack_1_38",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-08T10:46:00"
+  },
+  {
+    "event_id": "slack_1_14",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-08T10:51:00"
+  },
+  {
+    "event_id": "slack_1_39",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-08T10:58:00"
+  },
+  {
+    "event_id": "slack_1_35",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-08T11:15:00"
+  },
+  {
+    "event_id": "slack_1_15",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T11:23:00"
+  },
+  {
+    "event_id": "slack_1_23",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-08T11:38:00"
+  },
+  {
+    "event_id": "slack_1_11",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-08T12:14:00"
+  },
+  {
+    "event_id": "slack_1_1",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-08T12:36:00"
+  },
+  {
+    "event_id": "slack_1_7",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-08T12:54:00"
+  },
+  {
+    "event_id": "slack_1_5",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T12:55:00"
+  },
+  {
+    "event_id": "slack_1_10",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T13:08:00"
+  },
+  {
+    "event_id": "slack_1_4",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T13:13:00"
+  },
+  {
+    "event_id": "slack_1_16",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-08T13:15:00"
+  },
+  {
+    "event_id": "slack_1_0",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T13:31:00"
+  },
+  {
+    "event_id": "slack_1_21",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T13:31:00"
+  },
+  {
+    "event_id": "slack_1_32",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-08T14:07:00"
+  },
+  {
+    "event_id": "slack_1_2",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-08T14:19:00"
+  },
+  {
+    "event_id": "slack_1_31",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T14:21:00"
+  },
+  {
+    "event_id": "slack_1_12",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T15:02:00"
+  },
+  {
+    "event_id": "slack_1_36",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T15:18:00"
+  },
+  {
+    "event_id": "slack_1_28",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-08T15:53:00"
+  },
+  {
+    "event_id": "slack_1_19",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-08T15:56:00"
+  },
+  {
+    "event_id": "slack_1_22",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T16:13:00"
+  },
+  {
+    "event_id": "slack_1_3",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T16:28:00"
+  },
+  {
+    "event_id": "slack_1_33",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-08T16:49:00"
+  },
+  {
+    "event_id": "slack_1_9",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-08T17:17:00"
+  },
+  {
+    "event_id": "slack_1_30",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-08T17:55:00"
+  },
+  {
+    "event_id": "slack_2_6",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T09:09:00"
+  },
+  {
+    "event_id": "slack_2_18",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T09:24:00"
+  },
+  {
+    "event_id": "slack_2_7",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T09:36:00"
+  },
+  {
+    "event_id": "slack_2_23",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-09T09:39:00"
+  },
+  {
+    "event_id": "slack_2_9",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T09:40:00"
+  },
+  {
+    "event_id": "slack_2_26",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T09:45:00"
+  },
+  {
+    "event_id": "slack_2_37",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T10:26:00"
+  },
+  {
+    "event_id": "slack_2_38",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T10:35:00"
+  },
+  {
+    "event_id": "slack_2_10",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T10:45:00"
+  },
+  {
+    "event_id": "slack_2_11",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T11:38:00"
+  },
+  {
+    "event_id": "slack_2_5",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T11:45:00"
+  },
+  {
+    "event_id": "slack_2_12",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T12:01:00"
+  },
+  {
+    "event_id": "slack_2_22",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T12:02:00"
+  },
+  {
+    "event_id": "slack_2_32",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-09T12:16:00"
+  },
+  {
+    "event_id": "slack_2_16",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-09T12:24:00"
+  },
+  {
+    "event_id": "slack_2_1",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T12:28:00"
+  },
+  {
+    "event_id": "slack_2_39",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T12:50:00"
+  },
+  {
+    "event_id": "slack_2_14",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T13:14:00"
+  },
+  {
+    "event_id": "slack_2_0",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-09T13:38:00"
+  },
+  {
+    "event_id": "slack_2_34",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T13:53:00"
+  },
+  {
+    "event_id": "slack_2_30",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T14:07:00"
+  },
+  {
+    "event_id": "slack_2_33",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-09T14:08:00"
+  },
+  {
+    "event_id": "slack_2_17",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T14:12:00"
+  },
+  {
+    "event_id": "slack_2_24",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T14:21:00"
+  },
+  {
+    "event_id": "slack_2_29",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T14:21:00"
+  },
+  {
+    "event_id": "slack_2_31",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-09T14:34:00"
+  },
+  {
+    "event_id": "slack_2_19",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-09T14:36:00"
+  },
+  {
+    "event_id": "slack_2_21",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T14:39:00"
+  },
+  {
+    "event_id": "slack_2_13",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T14:40:00"
+  },
+  {
+    "event_id": "slack_2_4",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T14:41:00"
+  },
+  {
+    "event_id": "slack_2_20",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-09T14:59:00"
+  },
+  {
+    "event_id": "slack_2_28",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T15:12:00"
+  },
+  {
+    "event_id": "slack_2_15",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-09T15:31:00"
+  },
+  {
+    "event_id": "slack_2_25",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T15:34:00"
+  },
+  {
+    "event_id": "slack_2_3",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-09T16:13:00"
+  },
+  {
+    "event_id": "slack_2_8",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-09T16:20:00"
+  },
+  {
+    "event_id": "slack_2_35",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T16:56:00"
+  },
+  {
+    "event_id": "slack_2_2",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-09T17:37:00"
+  },
+  {
+    "event_id": "slack_2_36",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T17:43:00"
+  },
+  {
+    "event_id": "slack_2_27",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-09T17:52:00"
+  },
+  {
+    "event_id": "slack_3_3",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-10T09:05:00"
+  },
+  {
+    "event_id": "slack_3_39",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T09:12:00"
+  },
+  {
+    "event_id": "slack_3_20",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-10T09:29:00"
+  },
+  {
+    "event_id": "slack_3_29",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-10T09:31:00"
+  },
+  {
+    "event_id": "slack_3_37",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T09:42:00"
+  },
+  {
+    "event_id": "slack_3_0",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T09:47:00"
+  },
+  {
+    "event_id": "slack_3_5",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-10T09:51:00"
+  },
+  {
+    "event_id": "slack_3_38",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-10T10:10:00"
+  },
+  {
+    "event_id": "slack_3_27",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-10T10:23:00"
+  },
+  {
+    "event_id": "slack_3_23",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-10T10:25:00"
+  },
+  {
+    "event_id": "slack_3_13",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T11:21:00"
+  },
+  {
+    "event_id": "slack_3_30",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T11:36:00"
+  },
+  {
+    "event_id": "slack_3_33",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-10T11:47:00"
+  },
+  {
+    "event_id": "slack_3_21",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-10T11:49:00"
+  },
+  {
+    "event_id": "slack_3_32",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-10T11:51:00"
+  },
+  {
+    "event_id": "slack_3_14",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T12:39:00"
+  },
+  {
+    "event_id": "slack_3_31",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T12:43:00"
+  },
+  {
+    "event_id": "slack_3_4",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-10T12:44:00"
+  },
+  {
+    "event_id": "slack_3_36",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T13:08:00"
+  },
+  {
+    "event_id": "slack_3_12",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-10T13:38:00"
+  },
+  {
+    "event_id": "slack_3_34",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-10T14:19:00"
+  },
+  {
+    "event_id": "slack_3_25",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T14:35:00"
+  },
+  {
+    "event_id": "slack_3_28",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-10T14:58:00"
+  },
+  {
+    "event_id": "slack_3_26",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T15:28:00"
+  },
+  {
+    "event_id": "slack_3_17",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T15:29:00"
+  },
+  {
+    "event_id": "slack_3_2",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-10T15:33:00"
+  },
+  {
+    "event_id": "slack_3_16",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-10T15:38:00"
+  },
+  {
+    "event_id": "slack_3_18",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T15:39:00"
+  },
+  {
+    "event_id": "slack_3_22",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-10T15:43:00"
+  },
+  {
+    "event_id": "slack_3_35",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-10T15:46:00"
+  },
+  {
+    "event_id": "slack_3_11",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T16:30:00"
+  },
+  {
+    "event_id": "slack_3_7",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-10T16:33:00"
+  },
+  {
+    "event_id": "slack_3_8",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-10T16:36:00"
+  },
+  {
+    "event_id": "slack_3_9",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-10T16:40:00"
+  },
+  {
+    "event_id": "slack_3_1",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-10T16:46:00"
+  },
+  {
+    "event_id": "slack_3_6",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T16:47:00"
+  },
+  {
+    "event_id": "slack_3_24",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T16:52:00"
+  },
+  {
+    "event_id": "slack_3_15",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-10T16:57:00"
+  },
+  {
+    "event_id": "slack_3_19",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-10T17:19:00"
+  },
+  {
+    "event_id": "slack_3_10",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-10T17:53:00"
+  },
+  {
+    "event_id": "slack_4_37",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T09:02:00"
+  },
+  {
+    "event_id": "slack_4_8",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T09:10:00"
+  },
+  {
+    "event_id": "slack_4_27",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T09:52:00"
+  },
+  {
+    "event_id": "slack_4_28",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-11T10:06:00"
+  },
+  {
+    "event_id": "slack_4_9",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T10:27:00"
+  },
+  {
+    "event_id": "slack_4_30",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-11T10:27:00"
+  },
+  {
+    "event_id": "slack_4_34",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-11T10:41:00"
+  },
+  {
+    "event_id": "slack_4_25",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T10:45:00"
+  },
+  {
+    "event_id": "slack_4_24",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T11:09:00"
+  },
+  {
+    "event_id": "slack_4_29",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T11:35:00"
+  },
+  {
+    "event_id": "slack_4_1",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T11:36:00"
+  },
+  {
+    "event_id": "slack_4_19",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T12:16:00"
+  },
+  {
+    "event_id": "slack_4_21",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T12:18:00"
+  },
+  {
+    "event_id": "slack_4_31",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T12:51:00"
+  },
+  {
+    "event_id": "slack_4_36",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-11T13:05:00"
+  },
+  {
+    "event_id": "slack_4_10",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T13:06:00"
+  },
+  {
+    "event_id": "slack_4_35",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T13:30:00"
+  },
+  {
+    "event_id": "slack_4_23",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-11T13:40:00"
+  },
+  {
+    "event_id": "slack_4_7",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T13:46:00"
+  },
+  {
+    "event_id": "slack_4_38",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T13:58:00"
+  },
+  {
+    "event_id": "slack_4_12",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T14:01:00"
+  },
+  {
+    "event_id": "slack_4_22",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T14:09:00"
+  },
+  {
+    "event_id": "slack_4_33",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T14:12:00"
+  },
+  {
+    "event_id": "slack_4_13",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T14:13:00"
+  },
+  {
+    "event_id": "slack_4_17",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-11T14:13:00"
+  },
+  {
+    "event_id": "slack_4_18",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T14:23:00"
+  },
+  {
+    "event_id": "slack_4_3",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-11T14:30:00"
+  },
+  {
+    "event_id": "slack_4_5",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T14:44:00"
+  },
+  {
+    "event_id": "slack_4_16",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T15:00:00"
+  },
+  {
+    "event_id": "slack_4_15",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T16:15:00"
+  },
+  {
+    "event_id": "slack_4_0",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T16:23:00"
+  },
+  {
+    "event_id": "slack_4_11",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T16:38:00"
+  },
+  {
+    "event_id": "slack_4_4",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T16:41:00"
+  },
+  {
+    "event_id": "slack_4_32",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T16:41:00"
+  },
+  {
+    "event_id": "slack_4_39",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-11T16:44:00"
+  },
+  {
+    "event_id": "slack_4_26",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T17:00:00"
+  },
+  {
+    "event_id": "slack_4_14",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T17:04:00"
+  },
+  {
+    "event_id": "slack_4_2",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-11T17:15:00"
+  },
+  {
+    "event_id": "slack_4_6",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-11T17:19:00"
+  },
+  {
+    "event_id": "slack_4_20",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-11T17:57:00"
+  },
+  {
+    "event_id": "slack_5_21",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T09:29:00"
+  },
+  {
+    "event_id": "slack_5_15",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T09:37:00"
+  },
+  {
+    "event_id": "slack_5_2",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T10:01:00"
+  },
+  {
+    "event_id": "slack_5_29",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T10:11:00"
+  },
+  {
+    "event_id": "slack_5_7",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T10:33:00"
+  },
+  {
+    "event_id": "slack_5_23",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-12T10:35:00"
+  },
+  {
+    "event_id": "slack_5_39",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T10:42:00"
+  },
+  {
+    "event_id": "slack_5_24",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T11:00:00"
+  },
+  {
+    "event_id": "slack_5_1",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-12T11:32:00"
+  },
+  {
+    "event_id": "slack_5_32",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T11:32:00"
+  },
+  {
+    "event_id": "slack_5_22",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-12T11:42:00"
+  },
+  {
+    "event_id": "slack_5_13",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T11:44:00"
+  },
+  {
+    "event_id": "slack_5_28",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T12:15:00"
+  },
+  {
+    "event_id": "slack_5_0",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T12:22:00"
+  },
+  {
+    "event_id": "slack_5_19",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-12T12:28:00"
+  },
+  {
+    "event_id": "slack_5_8",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T13:35:00"
+  },
+  {
+    "event_id": "slack_5_10",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T13:44:00"
+  },
+  {
+    "event_id": "slack_5_14",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T13:55:00"
+  },
+  {
+    "event_id": "slack_5_31",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T14:05:00"
+  },
+  {
+    "event_id": "slack_5_36",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T14:25:00"
+  },
+  {
+    "event_id": "slack_5_6",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T14:30:00"
+  },
+  {
+    "event_id": "slack_5_16",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T14:31:00"
+  },
+  {
+    "event_id": "slack_5_33",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T14:40:00"
+  },
+  {
+    "event_id": "slack_5_35",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T15:32:00"
+  },
+  {
+    "event_id": "slack_5_37",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T15:35:00"
+  },
+  {
+    "event_id": "slack_5_4",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T15:52:00"
+  },
+  {
+    "event_id": "slack_5_12",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T15:58:00"
+  },
+  {
+    "event_id": "slack_5_26",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T16:05:00"
+  },
+  {
+    "event_id": "slack_5_5",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-12T16:28:00"
+  },
+  {
+    "event_id": "slack_5_20",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T16:28:00"
+  },
+  {
+    "event_id": "slack_5_3",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-12T16:29:00"
+  },
+  {
+    "event_id": "slack_5_34",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-12T16:46:00"
+  },
+  {
+    "event_id": "slack_5_27",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T16:47:00"
+  },
+  {
+    "event_id": "slack_5_17",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-12T16:53:00"
+  },
+  {
+    "event_id": "slack_5_9",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T17:01:00"
+  },
+  {
+    "event_id": "slack_5_11",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T17:23:00"
+  },
+  {
+    "event_id": "slack_5_38",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-12T17:27:00"
+  },
+  {
+    "event_id": "slack_5_18",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-12T17:30:00"
+  },
+  {
+    "event_id": "slack_5_25",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-12T17:30:00"
+  },
+  {
+    "event_id": "slack_5_30",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-12T17:39:00"
+  },
+  {
+    "event_id": "slack_6_6",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T09:36:00"
+  },
+  {
+    "event_id": "slack_6_10",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-13T09:47:00"
+  },
+  {
+    "event_id": "slack_6_18",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T10:15:00"
+  },
+  {
+    "event_id": "slack_6_4",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T10:22:00"
+  },
+  {
+    "event_id": "slack_6_21",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T10:49:00"
+  },
+  {
+    "event_id": "slack_6_33",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-13T10:57:00"
+  },
+  {
+    "event_id": "slack_6_26",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T11:20:00"
+  },
+  {
+    "event_id": "slack_6_13",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T11:54:00"
+  },
+  {
+    "event_id": "slack_6_30",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T12:25:00"
+  },
+  {
+    "event_id": "slack_6_34",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T12:51:00"
+  },
+  {
+    "event_id": "slack_6_15",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T12:57:00"
+  },
+  {
+    "event_id": "slack_6_39",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T12:59:00"
+  },
+  {
+    "event_id": "slack_6_14",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T13:06:00"
+  },
+  {
+    "event_id": "slack_6_16",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T13:21:00"
+  },
+  {
+    "event_id": "slack_6_36",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T13:30:00"
+  },
+  {
+    "event_id": "slack_6_7",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T13:54:00"
+  },
+  {
+    "event_id": "slack_6_17",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T13:54:00"
+  },
+  {
+    "event_id": "slack_6_22",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T14:02:00"
+  },
+  {
+    "event_id": "slack_6_29",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T14:02:00"
+  },
+  {
+    "event_id": "slack_6_20",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T14:09:00"
+  },
+  {
+    "event_id": "slack_6_27",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T14:16:00"
+  },
+  {
+    "event_id": "slack_6_5",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T14:24:00"
+  },
+  {
+    "event_id": "slack_6_3",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T14:46:00"
+  },
+  {
+    "event_id": "slack_6_25",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-13T15:00:00"
+  },
+  {
+    "event_id": "slack_6_11",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "message",
+    "channel": "#general",
+    "timestamp": "2026-12-13T15:07:00"
+  },
+  {
+    "event_id": "slack_6_28",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T15:13:00"
+  },
+  {
+    "event_id": "slack_6_35",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T15:14:00"
+  },
+  {
+    "event_id": "slack_6_37",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T15:17:00"
+  },
+  {
+    "event_id": "slack_6_38",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T15:30:00"
+  },
+  {
+    "event_id": "slack_6_23",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T15:45:00"
+  },
+  {
+    "event_id": "slack_6_1",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-13T15:59:00"
+  },
+  {
+    "event_id": "slack_6_12",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T16:01:00"
+  },
+  {
+    "event_id": "slack_6_19",
+    "source": "slack",
+    "user": "dev_kiran",
+    "event_type": "ci_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T16:14:00"
+  },
+  {
+    "event_id": "slack_6_8",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "mention",
+    "channel": "#frontend",
+    "timestamp": "2026-12-13T16:24:00"
+  },
+  {
+    "event_id": "slack_6_9",
+    "source": "slack",
+    "user": "dev_asha",
+    "event_type": "message",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T16:34:00"
+  },
+  {
+    "event_id": "slack_6_2",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "deploy_alert",
+    "channel": "#ci-alerts",
+    "timestamp": "2026-12-13T17:00:00"
+  },
+  {
+    "event_id": "slack_6_32",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T17:13:00"
+  },
+  {
+    "event_id": "slack_6_24",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#backend",
+    "timestamp": "2026-12-13T17:28:00"
+  },
+  {
+    "event_id": "slack_6_31",
+    "source": "slack",
+    "user": "dev_meera",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-13T17:33:00"
+  },
+  {
+    "event_id": "slack_6_0",
+    "source": "slack",
+    "user": "dev_ravi",
+    "event_type": "mention",
+    "channel": "#general",
+    "timestamp": "2026-12-13T17:58:00"
+  }
+]
