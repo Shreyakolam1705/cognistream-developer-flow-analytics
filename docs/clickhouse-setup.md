@@ -45,3 +45,29 @@ two columns makes those queries fast.
 - Day 7: create tables and load slack_events.json.
 - Day 8: verify data with sql/queries.sql.
 - Day 9: optimise partition and sort key.
+
+
+## 7. Setup proof (Day 5, 18 Dec 2026)
+ClickHouse 24.8.14.39 is running in Docker with a 1 GB memory limit
+(my laptop has only 3.7 GB RAM).
+
+Start command:
+```
+docker run -d --name cognistream-clickhouse -p 8123:8123 -p 9000:9000 --memory=1g --ulimit nofile=262144:262144 clickhouse/clickhouse-server:24.8
+```
+
+First test queries:
+```
+docker exec cognistream-clickhouse clickhouse-client --query "SELECT version()"
+docker exec cognistream-clickhouse clickhouse-client --query "SELECT now()"
+```
+
+Result: version 24.8.14.39 returned, container status "Up", ports 8123 (HTTP)
+and 9000 (native client) open.
+
+Daily use:
+- Stop to free RAM: `docker stop cognistream-clickhouse`
+- Start again: `docker start cognistream-clickhouse`
+
+Note: the container has no password and runs only on my laptop. No secrets are
+stored in the repo.
