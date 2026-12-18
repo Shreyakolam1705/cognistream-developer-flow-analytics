@@ -1,0 +1,2102 @@
+[
+  {
+    "event_id": "ide_0034",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 268,
+    "timestamp": "2026-12-07T09:15:00"
+  },
+  {
+    "event_id": "ide_0123",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1740,
+    "timestamp": "2026-12-07T09:32:00"
+  },
+  {
+    "event_id": "ide_0008",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 155,
+    "timestamp": "2026-12-07T09:50:00"
+  },
+  {
+    "event_id": "ide_0281",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 369,
+    "timestamp": "2026-12-07T09:50:00"
+  },
+  {
+    "event_id": "ide_0072",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 599,
+    "timestamp": "2026-12-07T10:13:00"
+  },
+  {
+    "event_id": "ide_0066",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 76,
+    "timestamp": "2026-12-07T10:30:00"
+  },
+  {
+    "event_id": "ide_0037",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1462,
+    "timestamp": "2026-12-07T10:32:00"
+  },
+  {
+    "event_id": "ide_0029",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1147,
+    "timestamp": "2026-12-07T10:38:00"
+  },
+  {
+    "event_id": "ide_0283",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 405,
+    "timestamp": "2026-12-07T10:40:00"
+  },
+  {
+    "event_id": "ide_0243",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1671,
+    "timestamp": "2026-12-07T10:45:00"
+  },
+  {
+    "event_id": "ide_0251",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 117,
+    "timestamp": "2026-12-07T10:45:00"
+  },
+  {
+    "event_id": "ide_0019",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1534,
+    "timestamp": "2026-12-07T10:48:00"
+  },
+  {
+    "event_id": "ide_0208",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1603,
+    "timestamp": "2026-12-07T10:59:00"
+  },
+  {
+    "event_id": "ide_0136",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 876,
+    "timestamp": "2026-12-07T11:00:00"
+  },
+  {
+    "event_id": "ide_0150",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1462,
+    "timestamp": "2026-12-07T11:07:00"
+  },
+  {
+    "event_id": "ide_0280",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1298,
+    "timestamp": "2026-12-07T11:10:00"
+  },
+  {
+    "event_id": "ide_0185",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1568,
+    "timestamp": "2026-12-07T11:25:00"
+  },
+  {
+    "event_id": "ide_0017",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1443,
+    "timestamp": "2026-12-07T11:37:00"
+  },
+  {
+    "event_id": "ide_0006",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 1611,
+    "timestamp": "2026-12-07T11:44:00"
+  },
+  {
+    "event_id": "ide_0179",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 737,
+    "timestamp": "2026-12-07T11:56:00"
+  },
+  {
+    "event_id": "ide_0077",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 938,
+    "timestamp": "2026-12-07T12:02:00"
+  },
+  {
+    "event_id": "ide_0025",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1476,
+    "timestamp": "2026-12-07T12:10:00"
+  },
+  {
+    "event_id": "ide_0212",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 595,
+    "timestamp": "2026-12-07T12:28:00"
+  },
+  {
+    "event_id": "ide_0259",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1732,
+    "timestamp": "2026-12-07T12:31:00"
+  },
+  {
+    "event_id": "ide_0153",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 430,
+    "timestamp": "2026-12-07T12:41:00"
+  },
+  {
+    "event_id": "ide_0284",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 827,
+    "timestamp": "2026-12-07T12:49:00"
+  },
+  {
+    "event_id": "ide_0151",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1389,
+    "timestamp": "2026-12-07T12:51:00"
+  },
+  {
+    "event_id": "ide_0127",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1306,
+    "timestamp": "2026-12-07T12:52:00"
+  },
+  {
+    "event_id": "ide_0162",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 804,
+    "timestamp": "2026-12-07T12:57:00"
+  },
+  {
+    "event_id": "ide_0124",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1455,
+    "timestamp": "2026-12-07T13:03:00"
+  },
+  {
+    "event_id": "ide_0102",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 651,
+    "timestamp": "2026-12-07T13:36:00"
+  },
+  {
+    "event_id": "ide_0186",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1311,
+    "timestamp": "2026-12-07T13:46:00"
+  },
+  {
+    "event_id": "ide_0137",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 314,
+    "timestamp": "2026-12-07T13:49:00"
+  },
+  {
+    "event_id": "ide_0001",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 787,
+    "timestamp": "2026-12-07T13:52:00"
+  },
+  {
+    "event_id": "ide_0119",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1017,
+    "timestamp": "2026-12-07T13:54:00"
+  },
+  {
+    "event_id": "ide_0121",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 609,
+    "timestamp": "2026-12-07T13:56:00"
+  },
+  {
+    "event_id": "ide_0229",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 502,
+    "timestamp": "2026-12-07T14:15:00"
+  },
+  {
+    "event_id": "ide_0013",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 783,
+    "timestamp": "2026-12-07T14:27:00"
+  },
+  {
+    "event_id": "ide_0134",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 379,
+    "timestamp": "2026-12-07T14:34:00"
+  },
+  {
+    "event_id": "ide_0020",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 560,
+    "timestamp": "2026-12-07T14:45:00"
+  },
+  {
+    "event_id": "ide_0197",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1244,
+    "timestamp": "2026-12-07T14:52:00"
+  },
+  {
+    "event_id": "ide_0109",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1710,
+    "timestamp": "2026-12-07T15:20:00"
+  },
+  {
+    "event_id": "ide_0144",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 963,
+    "timestamp": "2026-12-07T15:25:00"
+  },
+  {
+    "event_id": "ide_0165",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 654,
+    "timestamp": "2026-12-07T15:26:00"
+  },
+  {
+    "event_id": "ide_0276",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1076,
+    "timestamp": "2026-12-07T15:30:00"
+  },
+  {
+    "event_id": "ide_0122",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1778,
+    "timestamp": "2026-12-07T15:39:00"
+  },
+  {
+    "event_id": "ide_0081",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 52,
+    "timestamp": "2026-12-07T15:40:00"
+  },
+  {
+    "event_id": "ide_0068",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 53,
+    "timestamp": "2026-12-07T16:04:00"
+  },
+  {
+    "event_id": "ide_0195",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1738,
+    "timestamp": "2026-12-07T16:05:00"
+  },
+  {
+    "event_id": "ide_0214",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 739,
+    "timestamp": "2026-12-07T16:21:00"
+  },
+  {
+    "event_id": "ide_0230",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1720,
+    "timestamp": "2026-12-07T16:32:00"
+  },
+  {
+    "event_id": "ide_0149",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 748,
+    "timestamp": "2026-12-07T16:44:00"
+  },
+  {
+    "event_id": "ide_0078",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 70,
+    "timestamp": "2026-12-07T16:52:00"
+  },
+  {
+    "event_id": "ide_0193",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 619,
+    "timestamp": "2026-12-07T17:04:00"
+  },
+  {
+    "event_id": "ide_0110",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 345,
+    "timestamp": "2026-12-07T17:12:00"
+  },
+  {
+    "event_id": "ide_0155",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1682,
+    "timestamp": "2026-12-07T17:27:00"
+  },
+  {
+    "event_id": "ide_0278",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 959,
+    "timestamp": "2026-12-07T17:27:00"
+  },
+  {
+    "event_id": "ide_0097",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1529,
+    "timestamp": "2026-12-07T17:40:00"
+  },
+  {
+    "event_id": "ide_0003",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1308,
+    "timestamp": "2026-12-07T17:46:00"
+  },
+  {
+    "event_id": "ide_0263",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 196,
+    "timestamp": "2026-12-07T17:54:00"
+  },
+  {
+    "event_id": "ide_0287",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 1128,
+    "timestamp": "2026-12-07T17:58:00"
+  },
+  {
+    "event_id": "ide_0236",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 126,
+    "timestamp": "2026-12-08T09:05:00"
+  },
+  {
+    "event_id": "ide_0032",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 285,
+    "timestamp": "2026-12-08T09:06:00"
+  },
+  {
+    "event_id": "ide_0190",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 929,
+    "timestamp": "2026-12-08T09:07:00"
+  },
+  {
+    "event_id": "ide_0206",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1039,
+    "timestamp": "2026-12-08T09:22:00"
+  },
+  {
+    "event_id": "ide_0133",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 1366,
+    "timestamp": "2026-12-08T09:26:00"
+  },
+  {
+    "event_id": "ide_0142",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 80,
+    "timestamp": "2026-12-08T09:28:00"
+  },
+  {
+    "event_id": "ide_0146",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1173,
+    "timestamp": "2026-12-08T10:33:00"
+  },
+  {
+    "event_id": "ide_0244",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 896,
+    "timestamp": "2026-12-08T10:34:00"
+  },
+  {
+    "event_id": "ide_0049",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 711,
+    "timestamp": "2026-12-08T10:57:00"
+  },
+  {
+    "event_id": "ide_0126",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 957,
+    "timestamp": "2026-12-08T11:02:00"
+  },
+  {
+    "event_id": "ide_0191",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 969,
+    "timestamp": "2026-12-08T11:05:00"
+  },
+  {
+    "event_id": "ide_0031",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 346,
+    "timestamp": "2026-12-08T11:13:00"
+  },
+  {
+    "event_id": "ide_0054",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 395,
+    "timestamp": "2026-12-08T11:39:00"
+  },
+  {
+    "event_id": "ide_0169",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1154,
+    "timestamp": "2026-12-08T12:36:00"
+  },
+  {
+    "event_id": "ide_0232",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1045,
+    "timestamp": "2026-12-08T12:38:00"
+  },
+  {
+    "event_id": "ide_0261",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 1171,
+    "timestamp": "2026-12-08T12:41:00"
+  },
+  {
+    "event_id": "ide_0219",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 802,
+    "timestamp": "2026-12-08T13:01:00"
+  },
+  {
+    "event_id": "ide_0188",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1436,
+    "timestamp": "2026-12-08T13:57:00"
+  },
+  {
+    "event_id": "ide_0269",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1573,
+    "timestamp": "2026-12-08T14:06:00"
+  },
+  {
+    "event_id": "ide_0298",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1274,
+    "timestamp": "2026-12-08T14:19:00"
+  },
+  {
+    "event_id": "ide_0161",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 388,
+    "timestamp": "2026-12-08T15:16:00"
+  },
+  {
+    "event_id": "ide_0198",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1463,
+    "timestamp": "2026-12-08T15:48:00"
+  },
+  {
+    "event_id": "ide_0160",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1243,
+    "timestamp": "2026-12-08T15:54:00"
+  },
+  {
+    "event_id": "ide_0279",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1397,
+    "timestamp": "2026-12-08T16:17:00"
+  },
+  {
+    "event_id": "ide_0267",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 674,
+    "timestamp": "2026-12-08T16:27:00"
+  },
+  {
+    "event_id": "ide_0226",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 866,
+    "timestamp": "2026-12-08T16:30:00"
+  },
+  {
+    "event_id": "ide_0200",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 254,
+    "timestamp": "2026-12-08T17:10:00"
+  },
+  {
+    "event_id": "ide_0111",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 742,
+    "timestamp": "2026-12-08T17:17:00"
+  },
+  {
+    "event_id": "ide_0175",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1054,
+    "timestamp": "2026-12-08T17:23:00"
+  },
+  {
+    "event_id": "ide_0059",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 800,
+    "timestamp": "2026-12-08T17:50:00"
+  },
+  {
+    "event_id": "ide_0258",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 1689,
+    "timestamp": "2026-12-08T18:00:00"
+  },
+  {
+    "event_id": "ide_0065",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 707,
+    "timestamp": "2026-12-09T09:07:00"
+  },
+  {
+    "event_id": "ide_0235",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 210,
+    "timestamp": "2026-12-09T09:07:00"
+  },
+  {
+    "event_id": "ide_0253",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1517,
+    "timestamp": "2026-12-09T09:11:00"
+  },
+  {
+    "event_id": "ide_0091",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 882,
+    "timestamp": "2026-12-09T09:45:00"
+  },
+  {
+    "event_id": "ide_0112",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 1312,
+    "timestamp": "2026-12-09T10:02:00"
+  },
+  {
+    "event_id": "ide_0038",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 321,
+    "timestamp": "2026-12-09T10:15:00"
+  },
+  {
+    "event_id": "ide_0147",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1725,
+    "timestamp": "2026-12-09T10:31:00"
+  },
+  {
+    "event_id": "ide_0050",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 698,
+    "timestamp": "2026-12-09T10:43:00"
+  },
+  {
+    "event_id": "ide_0266",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1249,
+    "timestamp": "2026-12-09T10:55:00"
+  },
+  {
+    "event_id": "ide_0238",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 653,
+    "timestamp": "2026-12-09T11:29:00"
+  },
+  {
+    "event_id": "ide_0027",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 1714,
+    "timestamp": "2026-12-09T12:12:00"
+  },
+  {
+    "event_id": "ide_0075",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1333,
+    "timestamp": "2026-12-09T12:28:00"
+  },
+  {
+    "event_id": "ide_0051",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 403,
+    "timestamp": "2026-12-09T12:35:00"
+  },
+  {
+    "event_id": "ide_0156",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1704,
+    "timestamp": "2026-12-09T12:38:00"
+  },
+  {
+    "event_id": "ide_0039",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1002,
+    "timestamp": "2026-12-09T12:48:00"
+  },
+  {
+    "event_id": "ide_0167",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 52,
+    "timestamp": "2026-12-09T13:00:00"
+  },
+  {
+    "event_id": "ide_0129",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 990,
+    "timestamp": "2026-12-09T13:06:00"
+  },
+  {
+    "event_id": "ide_0088",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 759,
+    "timestamp": "2026-12-09T13:18:00"
+  },
+  {
+    "event_id": "ide_0105",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 88,
+    "timestamp": "2026-12-09T13:21:00"
+  },
+  {
+    "event_id": "ide_0148",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1086,
+    "timestamp": "2026-12-09T13:30:00"
+  },
+  {
+    "event_id": "ide_0052",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 1726,
+    "timestamp": "2026-12-09T14:08:00"
+  },
+  {
+    "event_id": "ide_0035",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 1137,
+    "timestamp": "2026-12-09T14:20:00"
+  },
+  {
+    "event_id": "ide_0216",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1758,
+    "timestamp": "2026-12-09T14:47:00"
+  },
+  {
+    "event_id": "ide_0203",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 351,
+    "timestamp": "2026-12-09T14:49:00"
+  },
+  {
+    "event_id": "ide_0140",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1126,
+    "timestamp": "2026-12-09T15:07:00"
+  },
+  {
+    "event_id": "ide_0092",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 254,
+    "timestamp": "2026-12-09T15:08:00"
+  },
+  {
+    "event_id": "ide_0173",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 267,
+    "timestamp": "2026-12-09T15:11:00"
+  },
+  {
+    "event_id": "ide_0239",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 708,
+    "timestamp": "2026-12-09T15:11:00"
+  },
+  {
+    "event_id": "ide_0098",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 72,
+    "timestamp": "2026-12-09T15:35:00"
+  },
+  {
+    "event_id": "ide_0262",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1403,
+    "timestamp": "2026-12-09T15:39:00"
+  },
+  {
+    "event_id": "ide_0183",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1592,
+    "timestamp": "2026-12-09T15:43:00"
+  },
+  {
+    "event_id": "ide_0297",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1274,
+    "timestamp": "2026-12-09T15:46:00"
+  },
+  {
+    "event_id": "ide_0289",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 936,
+    "timestamp": "2026-12-09T16:07:00"
+  },
+  {
+    "event_id": "ide_0158",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 157,
+    "timestamp": "2026-12-09T16:19:00"
+  },
+  {
+    "event_id": "ide_0048",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1051,
+    "timestamp": "2026-12-09T16:49:00"
+  },
+  {
+    "event_id": "ide_0233",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 195,
+    "timestamp": "2026-12-09T16:49:00"
+  },
+  {
+    "event_id": "ide_0168",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 709,
+    "timestamp": "2026-12-09T17:01:00"
+  },
+  {
+    "event_id": "ide_0285",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1162,
+    "timestamp": "2026-12-09T17:28:00"
+  },
+  {
+    "event_id": "ide_0228",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 35,
+    "timestamp": "2026-12-09T17:35:00"
+  },
+  {
+    "event_id": "ide_0189",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 807,
+    "timestamp": "2026-12-09T17:45:00"
+  },
+  {
+    "event_id": "ide_0116",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 437,
+    "timestamp": "2026-12-09T17:56:00"
+  },
+  {
+    "event_id": "ide_0086",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 88,
+    "timestamp": "2026-12-10T09:23:00"
+  },
+  {
+    "event_id": "ide_0071",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 652,
+    "timestamp": "2026-12-10T09:40:00"
+  },
+  {
+    "event_id": "ide_0221",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 648,
+    "timestamp": "2026-12-10T09:51:00"
+  },
+  {
+    "event_id": "ide_0016",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 1350,
+    "timestamp": "2026-12-10T10:25:00"
+  },
+  {
+    "event_id": "ide_0275",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1441,
+    "timestamp": "2026-12-10T10:37:00"
+  },
+  {
+    "event_id": "ide_0096",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 621,
+    "timestamp": "2026-12-10T10:44:00"
+  },
+  {
+    "event_id": "ide_0225",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 1388,
+    "timestamp": "2026-12-10T11:17:00"
+  },
+  {
+    "event_id": "ide_0215",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1215,
+    "timestamp": "2026-12-10T11:31:00"
+  },
+  {
+    "event_id": "ide_0300",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 777,
+    "timestamp": "2026-12-10T11:46:00"
+  },
+  {
+    "event_id": "ide_0247",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1005,
+    "timestamp": "2026-12-10T11:53:00"
+  },
+  {
+    "event_id": "ide_0056",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1753,
+    "timestamp": "2026-12-10T12:10:00"
+  },
+  {
+    "event_id": "ide_0073",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1036,
+    "timestamp": "2026-12-10T12:10:00"
+  },
+  {
+    "event_id": "ide_0210",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1240,
+    "timestamp": "2026-12-10T12:16:00"
+  },
+  {
+    "event_id": "ide_0028",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 1056,
+    "timestamp": "2026-12-10T12:50:00"
+  },
+  {
+    "event_id": "ide_0199",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 251,
+    "timestamp": "2026-12-10T13:44:00"
+  },
+  {
+    "event_id": "ide_0131",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 963,
+    "timestamp": "2026-12-10T14:00:00"
+  },
+  {
+    "event_id": "ide_0177",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 1748,
+    "timestamp": "2026-12-10T14:01:00"
+  },
+  {
+    "event_id": "ide_0108",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1573,
+    "timestamp": "2026-12-10T14:06:00"
+  },
+  {
+    "event_id": "ide_0201",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 960,
+    "timestamp": "2026-12-10T14:07:00"
+  },
+  {
+    "event_id": "ide_0090",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 196,
+    "timestamp": "2026-12-10T14:09:00"
+  },
+  {
+    "event_id": "ide_0089",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1349,
+    "timestamp": "2026-12-10T14:14:00"
+  },
+  {
+    "event_id": "ide_0242",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1361,
+    "timestamp": "2026-12-10T14:37:00"
+  },
+  {
+    "event_id": "ide_0113",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 337,
+    "timestamp": "2026-12-10T14:56:00"
+  },
+  {
+    "event_id": "ide_0128",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 921,
+    "timestamp": "2026-12-10T15:01:00"
+  },
+  {
+    "event_id": "ide_0277",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 321,
+    "timestamp": "2026-12-10T15:03:00"
+  },
+  {
+    "event_id": "ide_0093",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 940,
+    "timestamp": "2026-12-10T15:05:00"
+  },
+  {
+    "event_id": "ide_0166",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1325,
+    "timestamp": "2026-12-10T15:08:00"
+  },
+  {
+    "event_id": "ide_0015",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 998,
+    "timestamp": "2026-12-10T15:10:00"
+  },
+  {
+    "event_id": "ide_0257",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 280,
+    "timestamp": "2026-12-10T15:38:00"
+  },
+  {
+    "event_id": "ide_0234",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 497,
+    "timestamp": "2026-12-10T15:57:00"
+  },
+  {
+    "event_id": "ide_0292",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 1478,
+    "timestamp": "2026-12-10T15:58:00"
+  },
+  {
+    "event_id": "ide_0159",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 1722,
+    "timestamp": "2026-12-10T16:04:00"
+  },
+  {
+    "event_id": "ide_0157",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 953,
+    "timestamp": "2026-12-10T16:05:00"
+  },
+  {
+    "event_id": "ide_0135",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 1148,
+    "timestamp": "2026-12-10T16:06:00"
+  },
+  {
+    "event_id": "ide_0094",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 484,
+    "timestamp": "2026-12-10T16:23:00"
+  },
+  {
+    "event_id": "ide_0047",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 161,
+    "timestamp": "2026-12-10T16:53:00"
+  },
+  {
+    "event_id": "ide_0294",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1772,
+    "timestamp": "2026-12-10T17:05:00"
+  },
+  {
+    "event_id": "ide_0249",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 879,
+    "timestamp": "2026-12-10T17:25:00"
+  },
+  {
+    "event_id": "ide_0007",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 801,
+    "timestamp": "2026-12-10T17:38:00"
+  },
+  {
+    "event_id": "ide_0117",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 498,
+    "timestamp": "2026-12-10T17:52:00"
+  },
+  {
+    "event_id": "ide_0103",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 658,
+    "timestamp": "2026-12-11T09:09:00"
+  },
+  {
+    "event_id": "ide_0087",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 904,
+    "timestamp": "2026-12-11T09:10:00"
+  },
+  {
+    "event_id": "ide_0174",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1420,
+    "timestamp": "2026-12-11T09:31:00"
+  },
+  {
+    "event_id": "ide_0202",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 99,
+    "timestamp": "2026-12-11T09:32:00"
+  },
+  {
+    "event_id": "ide_0213",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 630,
+    "timestamp": "2026-12-11T10:02:00"
+  },
+  {
+    "event_id": "ide_0172",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 486,
+    "timestamp": "2026-12-11T10:12:00"
+  },
+  {
+    "event_id": "ide_0082",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 107,
+    "timestamp": "2026-12-11T10:13:00"
+  },
+  {
+    "event_id": "ide_0182",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1024,
+    "timestamp": "2026-12-11T10:14:00"
+  },
+  {
+    "event_id": "ide_0130",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 222,
+    "timestamp": "2026-12-11T10:30:00"
+  },
+  {
+    "event_id": "ide_0010",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1760,
+    "timestamp": "2026-12-11T10:45:00"
+  },
+  {
+    "event_id": "ide_0171",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 649,
+    "timestamp": "2026-12-11T10:51:00"
+  },
+  {
+    "event_id": "ide_0145",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 1103,
+    "timestamp": "2026-12-11T11:32:00"
+  },
+  {
+    "event_id": "ide_0036",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 514,
+    "timestamp": "2026-12-11T11:35:00"
+  },
+  {
+    "event_id": "ide_0170",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1483,
+    "timestamp": "2026-12-11T11:43:00"
+  },
+  {
+    "event_id": "ide_0196",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 801,
+    "timestamp": "2026-12-11T11:46:00"
+  },
+  {
+    "event_id": "ide_0272",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1060,
+    "timestamp": "2026-12-11T12:18:00"
+  },
+  {
+    "event_id": "ide_0286",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 327,
+    "timestamp": "2026-12-11T12:18:00"
+  },
+  {
+    "event_id": "ide_0241",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1554,
+    "timestamp": "2026-12-11T12:23:00"
+  },
+  {
+    "event_id": "ide_0070",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1616,
+    "timestamp": "2026-12-11T12:36:00"
+  },
+  {
+    "event_id": "ide_0227",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 187,
+    "timestamp": "2026-12-11T13:25:00"
+  },
+  {
+    "event_id": "ide_0154",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 602,
+    "timestamp": "2026-12-11T13:30:00"
+  },
+  {
+    "event_id": "ide_0204",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 737,
+    "timestamp": "2026-12-11T13:54:00"
+  },
+  {
+    "event_id": "ide_0053",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 650,
+    "timestamp": "2026-12-11T14:00:00"
+  },
+  {
+    "event_id": "ide_0143",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1086,
+    "timestamp": "2026-12-11T14:10:00"
+  },
+  {
+    "event_id": "ide_0250",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 912,
+    "timestamp": "2026-12-11T14:26:00"
+  },
+  {
+    "event_id": "ide_0085",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1394,
+    "timestamp": "2026-12-11T14:28:00"
+  },
+  {
+    "event_id": "ide_0246",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 1174,
+    "timestamp": "2026-12-11T14:59:00"
+  },
+  {
+    "event_id": "ide_0024",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 740,
+    "timestamp": "2026-12-11T15:58:00"
+  },
+  {
+    "event_id": "ide_0033",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 900,
+    "timestamp": "2026-12-11T16:05:00"
+  },
+  {
+    "event_id": "ide_0018",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 330,
+    "timestamp": "2026-12-11T16:14:00"
+  },
+  {
+    "event_id": "ide_0084",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1464,
+    "timestamp": "2026-12-11T16:20:00"
+  },
+  {
+    "event_id": "ide_0295",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1613,
+    "timestamp": "2026-12-11T16:23:00"
+  },
+  {
+    "event_id": "ide_0060",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1141,
+    "timestamp": "2026-12-11T16:29:00"
+  },
+  {
+    "event_id": "ide_0107",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 219,
+    "timestamp": "2026-12-11T16:31:00"
+  },
+  {
+    "event_id": "ide_0011",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1113,
+    "timestamp": "2026-12-11T16:48:00"
+  },
+  {
+    "event_id": "ide_0248",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1736,
+    "timestamp": "2026-12-11T17:37:00"
+  },
+  {
+    "event_id": "ide_0101",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1216,
+    "timestamp": "2026-12-11T17:44:00"
+  },
+  {
+    "event_id": "ide_0099",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 419,
+    "timestamp": "2026-12-12T09:14:00"
+  },
+  {
+    "event_id": "ide_0178",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 233,
+    "timestamp": "2026-12-12T09:20:00"
+  },
+  {
+    "event_id": "ide_0044",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1606,
+    "timestamp": "2026-12-12T09:25:00"
+  },
+  {
+    "event_id": "ide_0022",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1765,
+    "timestamp": "2026-12-12T09:34:00"
+  },
+  {
+    "event_id": "ide_0026",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 484,
+    "timestamp": "2026-12-12T09:52:00"
+  },
+  {
+    "event_id": "ide_0083",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1172,
+    "timestamp": "2026-12-12T10:05:00"
+  },
+  {
+    "event_id": "ide_0069",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 441,
+    "timestamp": "2026-12-12T10:25:00"
+  },
+  {
+    "event_id": "ide_0106",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 382,
+    "timestamp": "2026-12-12T10:33:00"
+  },
+  {
+    "event_id": "ide_0002",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1277,
+    "timestamp": "2026-12-12T10:38:00"
+  },
+  {
+    "event_id": "ide_0061",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 1016,
+    "timestamp": "2026-12-12T10:49:00"
+  },
+  {
+    "event_id": "ide_0104",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 1557,
+    "timestamp": "2026-12-12T11:13:00"
+  },
+  {
+    "event_id": "ide_0040",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 642,
+    "timestamp": "2026-12-12T11:33:00"
+  },
+  {
+    "event_id": "ide_0209",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1021,
+    "timestamp": "2026-12-12T11:47:00"
+  },
+  {
+    "event_id": "ide_0256",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1243,
+    "timestamp": "2026-12-12T11:49:00"
+  },
+  {
+    "event_id": "ide_0194",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 468,
+    "timestamp": "2026-12-12T12:05:00"
+  },
+  {
+    "event_id": "ide_0014",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 638,
+    "timestamp": "2026-12-12T12:10:00"
+  },
+  {
+    "event_id": "ide_0245",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1772,
+    "timestamp": "2026-12-12T12:23:00"
+  },
+  {
+    "event_id": "ide_0063",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1424,
+    "timestamp": "2026-12-12T12:30:00"
+  },
+  {
+    "event_id": "ide_0180",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1070,
+    "timestamp": "2026-12-12T12:45:00"
+  },
+  {
+    "event_id": "ide_0045",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1280,
+    "timestamp": "2026-12-12T12:56:00"
+  },
+  {
+    "event_id": "ide_0118",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 1028,
+    "timestamp": "2026-12-12T13:04:00"
+  },
+  {
+    "event_id": "ide_0288",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 801,
+    "timestamp": "2026-12-12T13:15:00"
+  },
+  {
+    "event_id": "ide_0079",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 1046,
+    "timestamp": "2026-12-12T13:17:00"
+  },
+  {
+    "event_id": "ide_0255",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1564,
+    "timestamp": "2026-12-12T13:21:00"
+  },
+  {
+    "event_id": "ide_0265",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1119,
+    "timestamp": "2026-12-12T13:26:00"
+  },
+  {
+    "event_id": "ide_0095",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 1311,
+    "timestamp": "2026-12-12T13:32:00"
+  },
+  {
+    "event_id": "ide_0217",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1533,
+    "timestamp": "2026-12-12T13:34:00"
+  },
+  {
+    "event_id": "ide_0218",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 909,
+    "timestamp": "2026-12-12T13:36:00"
+  },
+  {
+    "event_id": "ide_0205",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1226,
+    "timestamp": "2026-12-12T13:58:00"
+  },
+  {
+    "event_id": "ide_0184",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio Code",
+    "duration_seconds": 56,
+    "timestamp": "2026-12-12T14:26:00"
+  },
+  {
+    "event_id": "ide_0120",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 113,
+    "timestamp": "2026-12-12T14:35:00"
+  },
+  {
+    "event_id": "ide_0100",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 1090,
+    "timestamp": "2026-12-12T14:58:00"
+  },
+  {
+    "event_id": "ide_0176",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1341,
+    "timestamp": "2026-12-12T15:00:00"
+  },
+  {
+    "event_id": "ide_0067",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1781,
+    "timestamp": "2026-12-12T15:04:00"
+  },
+  {
+    "event_id": "ide_0139",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 721,
+    "timestamp": "2026-12-12T15:09:00"
+  },
+  {
+    "event_id": "ide_0268",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1516,
+    "timestamp": "2026-12-12T15:17:00"
+  },
+  {
+    "event_id": "ide_0224",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 930,
+    "timestamp": "2026-12-12T15:22:00"
+  },
+  {
+    "event_id": "ide_0252",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 547,
+    "timestamp": "2026-12-12T15:27:00"
+  },
+  {
+    "event_id": "ide_0240",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1424,
+    "timestamp": "2026-12-12T15:33:00"
+  },
+  {
+    "event_id": "ide_0023",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 563,
+    "timestamp": "2026-12-12T15:54:00"
+  },
+  {
+    "event_id": "ide_0291",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 1423,
+    "timestamp": "2026-12-12T16:04:00"
+  },
+  {
+    "event_id": "ide_0064",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 411,
+    "timestamp": "2026-12-12T16:16:00"
+  },
+  {
+    "event_id": "ide_0125",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1106,
+    "timestamp": "2026-12-12T16:17:00"
+  },
+  {
+    "event_id": "ide_0012",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1767,
+    "timestamp": "2026-12-12T16:29:00"
+  },
+  {
+    "event_id": "ide_0115",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 714,
+    "timestamp": "2026-12-12T16:35:00"
+  },
+  {
+    "event_id": "ide_0223",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 549,
+    "timestamp": "2026-12-12T16:38:00"
+  },
+  {
+    "event_id": "ide_0273",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 315,
+    "timestamp": "2026-12-12T16:48:00"
+  },
+  {
+    "event_id": "ide_0041",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1570,
+    "timestamp": "2026-12-12T17:12:00"
+  },
+  {
+    "event_id": "ide_0042",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio",
+    "duration_seconds": 1090,
+    "timestamp": "2026-12-12T17:18:00"
+  },
+  {
+    "event_id": "ide_0222",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 285,
+    "timestamp": "2026-12-12T17:22:00"
+  },
+  {
+    "event_id": "ide_0055",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1053,
+    "timestamp": "2026-12-12T17:39:00"
+  },
+  {
+    "event_id": "ide_0293",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 168,
+    "timestamp": "2026-12-12T17:39:00"
+  },
+  {
+    "event_id": "ide_0057",
+    "developer_id": "dev_meera",
+    "app": "PyCharm",
+    "duration_seconds": 241,
+    "timestamp": "2026-12-12T17:47:00"
+  },
+  {
+    "event_id": "ide_0290",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1324,
+    "timestamp": "2026-12-13T09:08:00"
+  },
+  {
+    "event_id": "ide_0080",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 779,
+    "timestamp": "2026-12-13T09:11:00"
+  },
+  {
+    "event_id": "ide_0207",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 469,
+    "timestamp": "2026-12-13T09:15:00"
+  },
+  {
+    "event_id": "ide_0163",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 1533,
+    "timestamp": "2026-12-13T09:48:00"
+  },
+  {
+    "event_id": "ide_0270",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio",
+    "duration_seconds": 682,
+    "timestamp": "2026-12-13T09:50:00"
+  },
+  {
+    "event_id": "ide_0274",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 882,
+    "timestamp": "2026-12-13T10:01:00"
+  },
+  {
+    "event_id": "ide_0043",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 1271,
+    "timestamp": "2026-12-13T10:12:00"
+  },
+  {
+    "event_id": "ide_0211",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1589,
+    "timestamp": "2026-12-13T10:14:00"
+  },
+  {
+    "event_id": "ide_0062",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1395,
+    "timestamp": "2026-12-13T10:18:00"
+  },
+  {
+    "event_id": "ide_0192",
+    "developer_id": "dev_ravi",
+    "app": "Visual Studio Code",
+    "duration_seconds": 85,
+    "timestamp": "2026-12-13T10:32:00"
+  },
+  {
+    "event_id": "ide_0237",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1451,
+    "timestamp": "2026-12-13T10:32:00"
+  },
+  {
+    "event_id": "ide_0299",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 89,
+    "timestamp": "2026-12-13T10:36:00"
+  },
+  {
+    "event_id": "ide_0187",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 1196,
+    "timestamp": "2026-12-13T10:44:00"
+  },
+  {
+    "event_id": "ide_0005",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 344,
+    "timestamp": "2026-12-13T10:49:00"
+  },
+  {
+    "event_id": "ide_0264",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 202,
+    "timestamp": "2026-12-13T11:24:00"
+  },
+  {
+    "event_id": "ide_0132",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 1555,
+    "timestamp": "2026-12-13T11:47:00"
+  },
+  {
+    "event_id": "ide_0009",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 187,
+    "timestamp": "2026-12-13T11:49:00"
+  },
+  {
+    "event_id": "ide_0254",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 609,
+    "timestamp": "2026-12-13T12:05:00"
+  },
+  {
+    "event_id": "ide_0282",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 1057,
+    "timestamp": "2026-12-13T12:58:00"
+  },
+  {
+    "event_id": "ide_0114",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 219,
+    "timestamp": "2026-12-13T13:10:00"
+  },
+  {
+    "event_id": "ide_0296",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 272,
+    "timestamp": "2026-12-13T13:32:00"
+  },
+  {
+    "event_id": "ide_0152",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 92,
+    "timestamp": "2026-12-13T13:45:00"
+  },
+  {
+    "event_id": "ide_0271",
+    "developer_id": "dev_asha",
+    "app": "Visual Studio",
+    "duration_seconds": 1768,
+    "timestamp": "2026-12-13T14:01:00"
+  },
+  {
+    "event_id": "ide_0138",
+    "developer_id": "dev_ravi",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 814,
+    "timestamp": "2026-12-13T14:38:00"
+  },
+  {
+    "event_id": "ide_0260",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 844,
+    "timestamp": "2026-12-13T14:45:00"
+  },
+  {
+    "event_id": "ide_0181",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1425,
+    "timestamp": "2026-12-13T14:56:00"
+  },
+  {
+    "event_id": "ide_0164",
+    "developer_id": "dev_ravi",
+    "app": "PyCharm",
+    "duration_seconds": 666,
+    "timestamp": "2026-12-13T15:18:00"
+  },
+  {
+    "event_id": "ide_0074",
+    "developer_id": "dev_kiran",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 971,
+    "timestamp": "2026-12-13T16:00:00"
+  },
+  {
+    "event_id": "ide_0004",
+    "developer_id": "dev_kiran",
+    "app": "PyCharm",
+    "duration_seconds": 148,
+    "timestamp": "2026-12-13T16:24:00"
+  },
+  {
+    "event_id": "ide_0058",
+    "developer_id": "dev_meera",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 225,
+    "timestamp": "2026-12-13T16:26:00"
+  },
+  {
+    "event_id": "ide_0021",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio",
+    "duration_seconds": 208,
+    "timestamp": "2026-12-13T16:47:00"
+  },
+  {
+    "event_id": "ide_0141",
+    "developer_id": "dev_kiran",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1188,
+    "timestamp": "2026-12-13T16:53:00"
+  },
+  {
+    "event_id": "ide_0076",
+    "developer_id": "dev_asha",
+    "app": "PyCharm",
+    "duration_seconds": 931,
+    "timestamp": "2026-12-13T17:16:00"
+  },
+  {
+    "event_id": "ide_0220",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1660,
+    "timestamp": "2026-12-13T17:21:00"
+  },
+  {
+    "event_id": "ide_0231",
+    "developer_id": "dev_meera",
+    "app": "Visual Studio Code",
+    "duration_seconds": 1423,
+    "timestamp": "2026-12-13T17:27:00"
+  },
+  {
+    "event_id": "ide_0030",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 569,
+    "timestamp": "2026-12-13T17:43:00"
+  },
+  {
+    "event_id": "ide_0046",
+    "developer_id": "dev_asha",
+    "app": "IntelliJ IDEA",
+    "duration_seconds": 377,
+    "timestamp": "2026-12-13T17:48:00"
+  }
+]

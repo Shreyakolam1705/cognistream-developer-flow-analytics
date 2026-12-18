@@ -1,0 +1,77 @@
+# CogniStream Data Pipeline
+
+This directory contains mock API generators and sample event datasets for the CogniStream Developer Flow-State & Cognitive Load Analytics project.
+
+## Directory Structure
+
+data-pipeline/
+|-- data/
+|   |-- github_events.json
+|   |-- ide_events.json
+|   `-- slack_events.json
+|-- mock_apis/
+|   |-- mock_github.py
+|   |-- mock_ide.py
+|   `-- mock_slack.py
+`-- README.md
+
+## Requirements
+
+- Python 3.8 or later
+- No external Python packages are required for the mock generators.
+
+## Running the Mock Generators
+
+Run these commands from the repository root directory.
+
+### 1. GitHub Events
+
+```powershell
+python data-pipeline/mock_apis/mock_github.py
+```
+
+Generates 300 synthetic GitHub events, including:
+- 150 commit events
+- 150 pull request events
+
+Output: `data-pipeline/data/github_events.json`
+
+### 2. IDE Activity Events
+
+```powershell
+python data-pipeline/mock_apis/mock_ide.py
+```
+
+Generates 300 synthetic IDE activity events with:
+- Developer ID
+- Application name
+- Activity duration in seconds
+- Timestamp
+
+Output: `data-pipeline/data/ide_events.json`
+
+### 3. Slack Events
+
+```powershell
+python data-pipeline/mock_apis/mock_slack.py
+```
+
+Generates synthetic Slack events, including messages, CI alerts, deployment alerts, and mentions.
+
+Output: `data-pipeline/data/slack_events.json`
+
+## Event Data Fields
+
+| Dataset | Fields |
+|---|---|
+| GitHub | event_id, developer_id, repo, event_type, timestamp |
+| IDE | event_id, developer_id, app, duration_seconds, timestamp |
+| Slack | event_id, source, user, event_type, channel, timestamp |
+
+## Notes
+
+- All datasets contain synthetic data for development and testing.
+- Developer IDs are shared across the GitHub and IDE datasets to support cross-source analytics.
+- Timestamps use ISO 8601 format.
+- IDE events are ActivityWatch-style synthetic records, not direct ActivityWatch API exports.
+- These datasets will support future event normalization, context-switching analysis, and flow-state estimation.
