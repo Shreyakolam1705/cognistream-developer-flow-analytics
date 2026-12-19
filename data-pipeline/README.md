@@ -75,3 +75,29 @@ Output: `data-pipeline/data/slack_events.json`
 - Timestamps use ISO 8601 format.
 - IDE events are ActivityWatch-style synthetic records, not direct ActivityWatch API exports.
 - These datasets will support future event normalization, context-switching analysis, and flow-state estimation.
+
+
+
+## Airflow Daily Extraction DAG
+
+The `cognistream_daily_extraction` DAG automates the daily execution of all three mock event extraction scripts using Apache Airflow.
+
+### Schedule
+- Runs daily using `@daily`.
+- Catchup is disabled.
+
+### Tasks and Execution Order
+
+The DAG executes three tasks sequentially:
+
+1. **github_extraction** – Runs `mock_github.py` to generate GitHub events.
+2. **ide_extraction** – Runs `mock_ide.py` to generate IDE activity events.
+3. **slack_extraction** – Runs `mock_slack.py` to generate Slack events.
+
+### DAG File
+
+`data-pipeline/dags/extraction_dag.py`
+
+### DAG ID
+
+`cognistream_daily_extraction`
