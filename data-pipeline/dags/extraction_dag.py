@@ -3,8 +3,7 @@ from datetime import datetime
 from pathlib import Path
 
 from airflow import DAG
-from airflow.operators.bash import BashOperator
-
+from airflow.providers.standard.operators.bash import BashOperator
 
 # Locate the project directories
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
