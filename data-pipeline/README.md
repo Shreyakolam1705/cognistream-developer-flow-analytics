@@ -101,3 +101,39 @@ The DAG executes three tasks sequentially:
 ### DAG ID
 
 `cognistream_daily_extraction`
+
+
+
+## Event Cleaning and Unification (Polars)
+
+The `clean_events.py` script uses Polars to clean and combine GitHub, IDE, and Slack event data.
+
+### How to Run
+
+From the project root directory, execute:
+
+```bash
+python data-pipeline/clean_events.py
+```
+
+### Cleaning Operations
+
+- Removes duplicate events using `event_id`.
+- Drops records with missing developer IDs or timestamps.
+- Converts timestamps into datetime values.
+- Maps Slack `user` to `developer_id`.
+- Sets GitHub and Slack `duration_seconds` to 0.
+- Assigns `ide_activity` as the IDE event type.
+- Stores additional source-specific fields in the `details` JSON text column.
+
+### Output
+
+The cleaned and unified dataset is saved to:
+
+`data-pipeline/data/clean_events.csv`
+
+The output contains seven columns:
+
+`event_id`, `source`, `developer_id`, `event_type`, `event_time`, `duration_seconds`, `details`
+
+Latest test result: **880 events** (300 GitHub, 300 IDE, 280 Slack).
