@@ -137,3 +137,34 @@ The output contains seven columns:
 `event_id`, `source`, `developer_id`, `event_type`, `event_time`, `duration_seconds`, `details`
 
 Latest test result: **880 events** (300 GitHub, 300 IDE, 280 Slack).
+
+
+## Flow-State Analysis
+
+Implemented `flow_analysis.py` using Polars to identify potential developer flow sessions from cleaned IDE activity data.
+
+### Detection Logic
+- Reads `data/clean_events.csv`.
+- Filters IDE activity events.
+- Groups events by developer and date.
+- Combines consecutive events when the gap is 5 minutes or less.
+- Calculates session duration.
+- Identifies potential flow sessions lasting 90 minutes or longer.
+
+### Output
+The analysis generates `data/flow_metrics.csv` with:
+- Developer ID
+- Session date and ID
+- Session start and end times
+- Event count
+- Session duration
+- Potential flow indicator
+
+### Current Results
+- IDE events analysed: 300
+- Total sessions detected: 201
+- Potential flow sessions: 1
+- Minimum flow duration: 90 minutes
+- Maximum allowed event gap: 5 minutes
+
+**Note:** Flow sessions are estimates based on IDE activity patterns and do not directly measure a developer's cognitive state.
