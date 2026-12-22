@@ -168,3 +168,40 @@ The analysis generates `data/flow_metrics.csv` with:
 - Maximum allowed event gap: 5 minutes
 
 **Note:** Flow sessions are estimates based on IDE activity patterns and do not directly measure a developer's cognitive state.
+
+
+## Validation
+
+CogniStream includes a validation script and automated tests to verify the cleaned event data.
+
+### 1. Run Event Validation
+
+From the project root, execute:
+
+```bash
+python data-pipeline/validate_events.py
+```
+
+The validation script checks:
+- Total number of rows.
+- Number of events per source (GitHub, IDE, Slack).
+- Null count for every column.
+- Duplicate event IDs.
+- Minimum and maximum event timestamps.
+
+### 2. Run Automated Tests
+
+Execute:
+
+```bash
+python -m pytest data-pipeline/tests/test_clean_events.py -v
+```
+
+The automated tests verify:
+- Total row count is 880.
+- No null values exist in `developer_id`.
+- Exactly four unique developer IDs exist.
+
+### Validation Results
+
+All three automated tests passed successfully.
