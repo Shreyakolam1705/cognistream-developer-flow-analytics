@@ -71,3 +71,26 @@ Daily use:
 
 Note: the container has no password and runs only on my laptop. No secrets are
 stored in the repo.
+
+## Schema check for time-series queries (23 Dec 2026)
+
+Data loaded: 880 events (GitHub 300, IDE 300, Slack 280), 7 to 13 Dec 2026.
+
+- Partition key: `toYYYYMM(event_time)`. Monthly partitions suit this data. Daily partitions would create many small parts.
+- Sorting key: `(developer_id, event_time)`. Flow-state analysis reads one developer's events in time order.
+
+Events per day:
+
+| Day | GitHub | IDE | Slack | Total |
+|---|---|---|---|---|
+| 07 Dec | 42 | 61 | 40 | 143 |
+| 08 Dec | 42 | 31 | 40 | 113 |
+| 09 Dec | 42 | 41 | 40 | 123 |
+| 10 Dec | 43 | 40 | 40 | 123 |
+| 11 Dec | 35 | 37 | 40 | 112 |
+| 12 Dec | 48 | 53 | 40 | 141 |
+| 13 Dec | 48 | 37 | 40 | 125 |
+
+`EXPLAIN indexes = 1` (one developer, one day) shows that the MinMax, partition and primary key conditions are applied. It read 2 of 2 parts and 2 of 2 granules, so no data was skipped. This is expected because the table is very small (one granule holds 8192 rows by default).
+
+Decision: keep the current schema.
