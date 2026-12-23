@@ -205,3 +205,19 @@ The automated tests verify:
 ### Validation Results
 
 All three automated tests passed successfully.
+
+
+## Airflow DAG flow
+
+The `cognistream_daily_extraction` DAG runs daily using the `@daily` schedule.
+
+The workflow executes these four tasks sequentially:
+
+1. `github_extraction` – Generates GitHub mock events.
+2. `ide_extraction` – Generates IDE activity events.
+3. `slack_extraction` – Generates Slack events.
+4. `clean_events` – Cleans and combines all extracted events into `data/clean_events.csv`.
+
+The cleaning task runs only after all three extraction tasks complete successfully.
+
+**Expected output:** 880 unified event records (300 GitHub, 300 IDE, and 280 Slack).
