@@ -13,8 +13,34 @@ Mock APIs (Python) -> Apache Airflow -> Polars (cleaning) -> ClickHouse -> FastA
 Python, Apache Airflow, Polars, ClickHouse, FastAPI, React, Tremor.js
 
 ## Team
-- Shreya Kolam (Team Lead): frontend, FastAPI, documentation, integration
-- Prakash Naik: data engineering
+- Shreya Kolam (Team Lead): mock Slack data, ClickHouse, flow-state logic, React + Tremor dashboard, documentation, integration
+- Prakash Naik: mock GitHub and IDE data, Airflow, Polars, FastAPI
 
-## Status
-Week 1 in progress.
+## Progress
+
+### Week 1 (done)
+- Mock data scripts
+- Airflow daily DAG
+- React + Tremor dashboard setup
+
+### Week 2 (done)
+- Polars cleaning and unification of events
+- ClickHouse 24.8 running in Docker
+- 880 mock events loaded (GitHub 300, IDE 300, Slack 280)
+- Schema check documented in `docs/clickhouse-setup.md`
+- Dashboard with 4 cards, an area chart and a bar chart (mock data)
+- Cleaning step added to the Airflow DAG (on branch `Prakash`, merge pending)
+
+### Next
+- Week 3: flow-state logic (90+ minute blocks) and context-switching charts
+- Week 4: FastAPI layer and dashboard polish
+
+## Run the dashboard
+    cd frontend
+    npm install
+    npm run dev
+
+Then open http://localhost:5173
+
+## Data
+All data in this project is mock data.
