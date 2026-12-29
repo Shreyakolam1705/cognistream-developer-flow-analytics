@@ -31,7 +31,7 @@ export default function App() {
     <main className="p-6 max-w-6xl mx-auto">
       <div className="rounded-2xl shadow-2xl bg-gradient-to-r from-blue-600 via-violet-600 to-rose-500 p-6 text-white">
         <h1 className="text-3xl font-bold">CogniStream: Developer Flow-State Dashboard</h1>
-        <p className="mt-1 opacity-90">Mock data - Week 1 scaffold</p>
+        <p className="mt-1 opacity-90">Mock data - Week 2 base metrics</p>
       </div>
 
       <Grid numItemsSm={2} numItemsLg={4} className="gap-6 mt-8">
