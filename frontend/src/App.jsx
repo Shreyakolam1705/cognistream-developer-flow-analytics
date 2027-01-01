@@ -1,4 +1,5 @@
 ﻿import { Card, Metric, Text, Grid, AreaChart, BarChart, Badge } from "@tremor/react";
+import ContextSwitching from "./components/ContextSwitching";
 
 const metrics = [
   { title: "Total Commits", value: "128", color: "blue", note: "+12% vs last week" },
@@ -74,6 +75,7 @@ export default function App() {
           </Card>
         </div>
       </Grid>
+      <div className="mt-8"><ContextSwitching /></div>
     </main>
   );
 }
